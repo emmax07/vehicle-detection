@@ -1,0 +1,32 @@
+# === Python System Files ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.env
+
+# === Machine Learning Models & Weights ===
+# Prevents committing massive weights to your codebase history
+*.pt
+*.onnx
+*.engine
+models/
+runs/
+
+# === User Data / Local Testing Files ===
+# Keeps your test imagery separate from the main repository
+images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# === IDE & OS Metadata ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
